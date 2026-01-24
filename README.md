@@ -71,8 +71,16 @@ Fullstack Developer — build sản phẩm end-to-end từ **UI → API → Data
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=000000" />
   <img src="https://img.shields.io/badge/Firebase%20Auth-FFCA28?style=for-the-badge&logo=firebase&logoColor=000000" />
   <img src="https://img.shields.io/badge/Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=000000" />
-  <img src="https://img.shields.io/badge/Firebase%20Storage-FFCA28?style=for-the-badge&logo=firebase&logoColor=000000" />
-  <img src="https://img.shields.io/badge/Cloud%20Functions-FFCA28?style=for-the-badge&logo=firebase&logoColor=000000" />
+</p>
+
+---
+
+### ☁️ Cloud (AWS)
+<p align="left">
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS%20S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS%20EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=000000" />
+  <img src="https://img.shields.io/badge/AWS%20RDS-527FFF?style=for-the-badge&logo=amazonrds&logoColor=white" />
 </p>
 
 ---
@@ -129,11 +137,12 @@ Fullstack Developer — build sản phẩm end-to-end từ **UI → API → Data
 - Queue jobs BullMQ
 - Upload file (multer)
 - API docs (Swagger)
-- Firebase Auth / Firestore / Storage / Cloud Functions
+- Firebase Auth 
+- AWS S3 / EC2 
 - Deploy production: Docker + VPS + CI/CD
 
 ---
 
 ## 📫 Contact
 - Email: `okhuy495@gmail.com`
-- GitHub: `https://github.com/Delunsss2345`
+
