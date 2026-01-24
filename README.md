@@ -1,45 +1,100 @@
-<h1 align="center">Hi, I'm Delunsss2345 👋</h1>
-<p align="center"><i>lỏ code (chính hiệu)</i></p>
+# 👋 Hi, I'm Huy
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&width=520&lines=l%E1%BB%8F+code+nh%C6%B0ng+v%E1%BA%ABn+g%C3%B5+b%C3%A0n+ph%C3%ADm;bug+kh%C3%B4ng+t%E1%BB%B1+sinh+ra%2C+l%C3%A0+do+m%C3%ACnh+t%E1%BA%A1o;ship+ch%E1%BA%ADm+nh%C6%B0ng+kh%C3%B4ng+b%E1%BB%8F+cu%E1%BB%99c" alt="Typing SVG" />
+Fullstack Developer — build sản phẩm end-to-end từ **UI → API → Database → Deploy**.
+
+---
+
+
+### 🎨 Frontend
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react" height="40" />
+  <img src="https://skillicons.dev/icons?i=nextjs" height="40" />
+  <img src="https://skillicons.dev/icons?i=ts" height="40" />
+  <img src="https://skillicons.dev/icons?i=js" height="40" />
+  <img src="https://skillicons.dev/icons?i=tailwind" height="40" />
+  <img src="https://skillicons.dev/icons?i=sass" height="40" />
+  <img src="https://cdn.simpleicons.org/shadcnui/000000" height="40" />
 </p>
 
 ---
 
-## 🧠 Giới thiệu sơ sơ
-
-- 🧩 Trình độ: **lỏ**
-- 🛠️ Hay nghịch mấy thứ như `React`, `Node`, `Express`
-- ☕ Có lúc đụng `Spring Boot` (đụng xong là mệt)
-- 🔐 Biết dùng `JWT`, `Cookie` (đôi khi quên xoá token)
-- 🎨 Thích UI gọn gàng, còn đẹp hay không là hên xui
-- ⚡ Real-time với `Socket.IO` khi rảnh
-- 💬 Hỏi gì cũng trả lời, đúng hay sai thì… tuỳ ngày
-- 📫 contact: **contact.phamthanhhuy@gmail.com**
-- 🎧 Code + lo-fi + bug
-
----
-
-## 🛠️ Mấy thứ hay xài (khi nó chịu chạy)
-
-### 🌐 Frontend
-<p>
-  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JS-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
-</p>
-
-### 🖥️ Backend
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
+### 🧬 ORM / ODM / Validation
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=prisma" height="40" />
+  <img src="https://cdn.simpleicons.org/sequelize/52B0E7" height="40" />
+  <img src="https://cdn.simpleicons.org/mongoose/880000" height="40" />
+  <img src="https://cdn.simpleicons.org/zod/3E67B1" height="40" />
 </p>
 
 ---
 
-> “Lỏ thì nhận là lỏ, nhưng bug là phải fix.”
+### 🛠️ Backend
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs" height="40" />
+  <img src="https://skillicons.dev/icons?i=express" height="40" />
+  <img src="https://skillicons.dev/icons?i=nestjs" height="40" />
+  <img src="https://cdn.simpleicons.org/socketdotio/010101" height="40" />
+  <img src="https://cdn.simpleicons.org/joi/000000" height="40" />
+</p>
+
+---
+
+### 🧠 Cache / Queue
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=redis" height="40" />
+  <img src="https://cdn.simpleicons.org/bullmq/FF3E00" height="40" />
+</p>
+
+---
+
+### 🗄️ Database
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql" height="40" />
+  <img src="https://skillicons.dev/icons?i=mongodb" height="40" />
+</p>
+
+---
+
+### 🐳 DevOps / Deployment
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=docker" height="40" />
+  <img src="https://skillicons.dev/icons?i=kubernetes" height="40" />
+  <img src="https://skillicons.dev/icons?i=nginx" height="40" />
+  <img src="https://skillicons.dev/icons?i=githubactions" height="40" />
+</p>
+
+---
+
+### 🧰 Tools
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postman" height="40" />
+  <img src="https://cdn.simpleicons.org/hoppscotch/31C48D" height="40" />
+  <img src="https://skillicons.dev/icons?i=git" height="40" />
+  <img src="https://skillicons.dev/icons?i=github" height="40" />
+</p>
+
+---
+
+## 🔐 Auth / Security (Concepts)
+- JWT (Access Token / Refresh Token)
+- Cookies / Session
+- RBAC (Role-based access control)
+- Password hashing (bcrypt)
+- Basic rate-limit / security headers
+
+---
+
+## 📌 Core Features mình làm tốt
+- CRUD chuẩn (Create / Read / Update / Delete)
+- Pagination / Filter / Sorting
+- Realtime (Socket.IO)
+- Validation (Joi / Zod)
+- Cache (Redis)
+- Queue/Job (BullMQ)
+- Deploy production (Docker + VPS + CI/CD)
+
+---
+
+## 📫 Contact
+- Email: `okhuy495@gmail.com`
+- GitHub: `your-github-link`
