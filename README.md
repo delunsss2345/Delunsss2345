@@ -66,14 +66,6 @@ Fullstack Developer — build sản phẩm end-to-end từ **UI → API → Data
 
 ---
 
-### 🔥 Firebase
-<p align="left">
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=000000" />
-  <img src="https://img.shields.io/badge/Firebase%20Auth-FFCA28?style=for-the-badge&logo=firebase&logoColor=000000" />
-  <img src="https://img.shields.io/badge/Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=000000" />
-</p>
-
----
 
 ### ☁️ Cloud (AWS)
 <p align="left">
@@ -137,7 +129,6 @@ Fullstack Developer — build sản phẩm end-to-end từ **UI → API → Data
 - Queue jobs BullMQ
 - Upload file (multer)
 - API docs (Swagger)
-- Firebase Auth 
 - AWS S3 / EC2 
 - Deploy production: Docker + VPS + CI/CD
 
