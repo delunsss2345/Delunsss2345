@@ -1,7 +1,6 @@
 # 👋 Hi, I'm Huy
 
 Fullstack Developer — build sản phẩm end-to-end từ **UI → API → Database → Deploy**.
-<!-- REPO_COUNT_START -->Total repos: ...<!-- REPO_COUNT_END -->
 ---
 
 ## 🧱 Tech Stack (Rectangular Badges)
