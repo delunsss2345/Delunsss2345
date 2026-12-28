@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/delunsss2345/Delunsss2345/e4bdfeb6a8fc3dbce5ab1be6723eb58188c737a5/assets/light.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/delunsss2345/Delunsss2345/e4bdfeb6a8fc3dbce5ab1be6723eb58188c737a5/assets/dark.svg" alt="Phạm Thanh Huy — Full-stack developer focused on backend and real-time systems in Ho Chi Minh City">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/delunsss2345/Delunsss2345/a4c68be5907898447c2d24b4c094e4fe0ce16c64/assets/light.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/delunsss2345/Delunsss2345/a4c68be5907898447c2d24b4c094e4fe0ce16c64/assets/dark.svg" alt="Phạm Thanh Huy — Full-stack developer focused on backend and real-time systems in Ho Chi Minh City">
 </picture>
 
 <p align="center">
@@ -9,9 +9,13 @@
 
 ## What happens if this runs twice?
 
-That’s the question I keep coming back to when I build real-time apps. A client reconnects, a worker retries a job, and suddenly someone gets the same message twice.
+A worker sends a notification, crashes before it commits its Kafka offset, then reads the same event again. How do you keep one message from turning into two alerts?
 
-I also contribute to Rust projects. Here are a few edge cases I’ve worked on.
+<img width="100%" src="https://raw.githubusercontent.com/delunsss2345/Delunsss2345/a4c68be5907898447c2d24b4c094e4fe0ce16c64/assets/message-flow.svg" alt="Example microservices flow. The gateway checks authentication. The message service writes to PostgreSQL and publishes to Kafka for realtime delivery, search indexing and notifications.">
+
+I’d give each event a stable ID and use it as an idempotency key when the notification provider supports it.
+
+## Merged patches
 
 | Merged PR | What I changed |
 | --- | --- |
