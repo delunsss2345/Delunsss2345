@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/delunsss2345/Delunsss2345/26ae91795ad107fc2bb05f49dafe8a438a848409/assets/light.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/delunsss2345/Delunsss2345/26ae91795ad107fc2bb05f49dafe8a438a848409/assets/dark.svg" alt="Phạm Thanh Huy — Full-stack developer focused on backend and real-time systems in Ho Chi Minh City">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/delunsss2345/Delunsss2345/8d9737d78f8e1601ad3b72bcbdb6c216a6f13b2f/assets/light.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/delunsss2345/Delunsss2345/8d9737d78f8e1601ad3b72bcbdb6c216a6f13b2f/assets/dark.svg" alt="Phạm Thanh Huy — Full-stack developer focused on backend and real-time systems in Ho Chi Minh City">
 </picture>
 
 <p align="center">
@@ -25,6 +25,7 @@ I also contribute to Rust projects. Here are a few edge cases I’ve worked on.
 
 | Layer | Tools |
 | --- | --- |
+| Languages | TypeScript, JavaScript, Go, Rust, Java |
 | Web | React, Next.js, Tailwind CSS, shadcn/ui, TanStack Query, Zustand |
 | APIs | Express, NestJS, Socket.IO, Zod, Swagger, Passport |
 | Storage | PostgreSQL, MySQL, MongoDB, Prisma, TypeORM |
