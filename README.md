@@ -9,11 +9,11 @@
 
 ## What happens if this runs twice?
 
-A worker sends a notification, crashes before it commits its Kafka offset, then reads the same event again. How do you keep one message from turning into two alerts?
+A BullMQ worker sends a push notification, then crashes before it marks the job complete. If another worker picks up the stalled job, how do you keep the user from getting two alerts?
 
-<img width="100%" src="https://raw.githubusercontent.com/delunsss2345/Delunsss2345/a4c68be5907898447c2d24b4c094e4fe0ce16c64/assets/message-flow.svg" alt="Example microservices flow. The gateway checks authentication. The message service writes to PostgreSQL and publishes to Kafka for realtime delivery, search indexing and notifications.">
+<img width="100%" src="https://raw.githubusercontent.com/delunsss2345/Delunsss2345/1bd26bb13b0fecb54aa8723443593d0afba64411/assets/message-flow.svg" alt="The gateway calls Auth and Message over gRPC. Message saves to PostgreSQL and publishes to RabbitMQ. Realtime, Search and Notify consume the event. Notify queues a BullMQ job in Redis for a push worker.">
 
-I’d give each event a stable ID and use it as an idempotency key when the notification provider supports it.
+I’d use the same idempotency key for every attempt to send that notification, assuming the push provider supports it. The key identifies the notification and recipient, so a retry still counts as the same delivery.
 
 ## Merged patches
 
@@ -31,9 +31,9 @@ I’d give each event a stable ID and use it as an idempotency key when the noti
 | --- | --- |
 | Languages | TypeScript, JavaScript, Go, Rust, Java |
 | Web | React, Next.js, Tailwind CSS, shadcn/ui, TanStack Query, Zustand |
-| APIs | Express, NestJS, Socket.IO, Zod, Swagger, Passport |
+| APIs | Express, NestJS, Socket.IO, gRPC, Zod, Swagger, Passport |
 | Storage | PostgreSQL, MySQL, MongoDB, Prisma, TypeORM |
-| Messaging | Redis Pub/Sub, BullMQ, Kafka, RabbitMQ |
+| Messaging | Redis Pub/Sub, BullMQ, RabbitMQ |
 | Testing | Jest, Playwright |
 | Infrastructure | AWS, Terraform, Docker, Kubernetes, Nginx, GitHub Actions |
 | Observability | OpenTelemetry, Grafana, Prometheus, Loki, Tempo |
