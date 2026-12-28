@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/light.svg?v=1">
-  <img width="100%" src="assets/dark.svg?v=1" alt="Phạm Thanh Huy — Full-stack developer focused on backend and real-time systems in Ho Chi Minh City">
+  <source media="(prefers-color-scheme: light)" srcset="assets/light.svg?v=2">
+  <img width="100%" src="assets/dark.svg?v=2" alt="Phạm Thanh Huy — Full-stack developer focused on backend and real-time systems in Ho Chi Minh City">
 </picture>
 
 <p align="center">
