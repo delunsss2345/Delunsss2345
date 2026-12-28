@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://huy-sea.me">Portfolio ↗</a> · <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Adelunsss2345">Merged PRs ↗</a> · <a href="mailto:okhuy495@gmail.com">Email ↗</a>
+  <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Adelunsss2345">Merged PRs ↗</a> · <a href="mailto:okhuy495@gmail.com">Email ↗</a>
 </p>
 
 ## What happens if this runs twice?
