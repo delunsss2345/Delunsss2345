@@ -1,10 +1,10 @@
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/delunsss2345/Delunsss2345/f41c48bd200487eed9dd28f6ae19f7165d68d117/assets/light.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/delunsss2345/Delunsss2345/f41c48bd200487eed9dd28f6ae19f7165d68d117/assets/dark.svg" alt="Phạm Thanh Huy — Full-stack developer in Ho Chi Minh City with a backend focus">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/delunsss2345/Delunsss2345/1a66f936609c446155cca93cb1a16de62b7190c1/assets/light.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/delunsss2345/Delunsss2345/1a66f936609c446155cca93cb1a16de62b7190c1/assets/dark.svg" alt="Phạm Thanh Huy — Full-stack developer in Ho Chi Minh City with a backend focus">
 </picture>
 
 <p align="center">
-  <a href="#about">About</a>　·　<a href="#open-source">Open source</a>　·　<a href="#architecture">Architecture</a>　·　<a href="#stack">Stack</a>　·　<a href="#contact">Contact</a>
+  <a href="#about">About</a>　·　<a href="#open-source">Open source</a>　·　<a href="#architecture">Architecture</a>　·　<a href="#stack">Stack</a>　·　<a href="#contact">Contact</a>　·　<a href="https://github.com/delunsss2345/Delunsss2345/blob/7af96f2a9cab4f6cc6537e1d42411cf2cb06006b/README.md">Full animation ↗</a>
 </p>
 
 <a id="about"></a>
@@ -43,7 +43,7 @@ I'm Huy, an IT student in Ho Chi Minh City. I build web apps with TypeScript and
 
 In this example, the gateway calls Auth and Message over gRPC. RabbitMQ routes the event to three consumers. Only Notify puts a delivery job on BullMQ.
 
-<img width="100%" src="assets/message-flow.svg" alt="Message delivery with a Redis authentication cache, PostgreSQL storage, RabbitMQ routing and a BullMQ worker retrying a push request. Timings are simulated.">
+<img width="100%" src="https://raw.githubusercontent.com/delunsss2345/Delunsss2345/1a66f936609c446155cca93cb1a16de62b7190c1/assets/message-flow.svg" alt="Message delivery with a Redis authentication cache, PostgreSQL storage, RabbitMQ routing and a BullMQ worker retrying a push request. Timings are simulated.">
 
 If the worker crashes after the provider accepts the push, BullMQ can run the job again. I'd reuse the same idempotency key for that notification and recipient on every attempt, provided the push API supports it.
 
@@ -69,5 +69,5 @@ If the worker crashes after the provider accepts the push, BullMQ can run the jo
 
 I'm looking for a **backend or full-stack internship in Ho Chi Minh City**. [Email me ↗](mailto:okhuy495@gmail.com)
 
-<img width="100%" src="assets/night.svg" alt="Claude and Codex on a rooftop above a pixel-art skyline at night.">
+<img width="100%" src="https://raw.githubusercontent.com/delunsss2345/Delunsss2345/1a66f936609c446155cca93cb1a16de62b7190c1/assets/night.svg" alt="Claude and Codex on a rooftop above a pixel-art skyline at night.">
 
