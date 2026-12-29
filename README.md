@@ -4,25 +4,50 @@
 </picture>
 
 <p align="center">
-  <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Adelunsss2345">Merged PRs ↗</a> · <a href="mailto:okhuy495@gmail.com">Email ↗</a>
+  <a href="#about">About</a>　·　<a href="#open-source">Open source</a>　·　<a href="#architecture">Architecture</a>　·　<a href="#stack">Stack</a>　·　<a href="#contact">Contact</a>
 </p>
 
-## What happens if this runs twice?
+<a id="about"></a>
 
-A BullMQ worker sends a push notification, then crashes before it marks the job complete. If another worker picks up the stalled job, how do you keep the user from getting two alerts?
+I'm Huy, an IT student in Ho Chi Minh City. I build web apps with TypeScript and Go, and I like tracking down the small bugs that make two runtimes behave differently.
 
-<img width="100%" src="https://raw.githubusercontent.com/delunsss2345/Delunsss2345/1bd26bb13b0fecb54aa8723443593d0afba64411/assets/message-flow.svg" alt="The gateway calls Auth and Message over gRPC. Message saves to PostgreSQL and publishes to RabbitMQ. Realtime, Search and Notify consume the event. Notify queues a BullMQ job in Redis for a push worker.">
+## Open source
 
-I’d use the same idempotency key for every attempt to send that notification, assuming the push provider supports it. The key identifies the notification and recipient, so a retry still counts as the same delivery.
+<img width="100%" src="assets/contributions.svg" alt="Public pull requests merged outside my own repositories, with a 14-day skyline of daily merges in UTC.">
 
-## Merged patches
+<sub>Public PRs merged outside my own repositories · Language by repository · [View all merges ↗](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Adelunsss2345+-user%3Adelunsss2345)</sub>
+
+### Latest merges
+
+<!-- merges -->
+<a href="https://github.com/psorixins10/smooth/pull/1"><img src="https://github.com/psorixins10.png?size=40" width="18" height="18" alt=""> <b>smooth #1</b></a> &nbsp;Fix Linux download watch cancellation and rename pairing<br>
+<a href="https://github.com/lucid-softworks/lumen/pull/1533"><img src="https://github.com/lucid-softworks.png?size=40" width="18" height="18" alt=""> <b>lumen #1533</b></a> &nbsp;fix&#40;node&#41;&#58; preserve interleaved HTTP raw headers<br>
+<a href="https://github.com/lucid-softworks/lumen/pull/1530"><img src="https://github.com/lucid-softworks.png?size=40" width="18" height="18" alt=""> <b>lumen #1530</b></a> &nbsp;perf&#40;strings&#41;&#58; stop collecting split results at the requested limit<br>
+<a href="https://github.com/lucid-softworks/lumen/pull/1529"><img src="https://github.com/lucid-softworks.png?size=40" width="18" height="18" alt=""> <b>lumen #1529</b></a> &nbsp;perf&#40;regexp&#41;&#58; collect numbered capture spans for replacement callbacks<br>
+<a href="https://github.com/lucid-softworks/lumen/pull/1527"><img src="https://github.com/lucid-softworks.png?size=40" width="18" height="18" alt=""> <b>lumen #1527</b></a> &nbsp;perf&#40;json&#41;&#58; copy ASCII spans between quotes and backslashes<br>
+<!-- /merges -->
+
+<details>
+<summary>Two Rust parser fixes in thiserror</summary>
 
 | Merged PR | What I changed |
 | --- | --- |
 | [thiserror #474](https://github.com/dtolnay/thiserror/pull/474) | Added support for Unicode field names in Rust error format strings. |
 | [thiserror #473](https://github.com/dtolnay/thiserror/pull/473) | Fixed how the parser reads field shorthand after the `..` range operator. |
-| [Lumen #1419](https://github.com/lucid-softworks/lumen/pull/1419) | Made an async test wait for destroy hooks instead of guessing that 5 ms was enough. |
-| [Lumen #1428](https://github.com/lucid-softworks/lumen/pull/1428) | Preserved the cancellation reason in `AbortError.cause`, even when it was `0`. |
+
+</details>
+
+## Architecture
+
+**What happens if a push notification runs twice?**
+
+In this example, the gateway calls Auth and Message over gRPC. RabbitMQ routes the event to three consumers. Only Notify puts a delivery job on BullMQ.
+
+<img width="100%" src="assets/message-flow.svg" alt="Message delivery with a Redis authentication cache, PostgreSQL storage, RabbitMQ routing and a BullMQ worker retrying a push request. Timings are simulated.">
+
+If the worker crashes after the provider accepts the push, BullMQ can run the job again. I'd reuse the same idempotency key for that notification and recipient on every attempt, provided the push API supports it.
+
+## Stack
 
 <details>
 <summary>Full stack, from the browser to production</summary>
@@ -40,5 +65,9 @@ I’d use the same idempotency key for every attempt to send that notification, 
 
 </details>
 
-**Open to backend and full-stack internships in Ho Chi Minh City.**  
-[okhuy495@gmail.com](mailto:okhuy495@gmail.com)
+## Contact
+
+I'm looking for a **backend or full-stack internship in Ho Chi Minh City**. [Email me ↗](mailto:okhuy495@gmail.com)
+
+<img width="100%" src="assets/night.svg" alt="Claude and Codex on a rooftop above a pixel-art skyline at night.">
+

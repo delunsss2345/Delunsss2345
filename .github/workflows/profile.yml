@@ -1,0 +1,29 @@
+name: Refresh public contributions
+on:
+  schedule:
+    - cron: '27 0 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/profile.py', '.github/workflows/profile.yml']
+permissions:
+  contents: write
+concurrency: profile-refresh
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Read public merged pull requests
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/profile.py
+      - name: Publish if changed
+        run: |
+          git add README.md assets/contributions.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update public merges and skyline'
+          git push origin HEAD:main
