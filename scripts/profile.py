@@ -55,8 +55,8 @@ def skyline(rows):
              '<style>text{font:16px monospace;fill:#bbc8d6}.n{font:bold 55px Arial,sans-serif;fill:#fff4df}'
              '@media(prefers-reduced-motion:reduce){.rise{animation:none!important}.roll{display:none}.n:not(.roll){opacity:1!important}}'
              '@keyframes grow{from{transform:scaleY(.02)}to{transform:scaleY(1)}}</style>',
-             '<rect width="1080" height="252" rx="10" fill="#11151b"/>',
-             '<text x="34" y="40" style="fill:#ff895f">PUBLIC MERGES</text>',
+             '<rect width="1080" height="252" rx="10" fill="#100b0f"/>',
+             '<text x="34" y="40" style="fill:#ff596a">PUBLIC MERGES</text>',
              f'<text x="1044" y="40" text-anchor="end">{TODAY} UTC</text>']
     for x, label, value in [(34,'Merged PRs',len(rows)),(201,'Repos',len(repos)),(335,'Top language',language)]:
         if isinstance(value, int):
@@ -69,19 +69,19 @@ def skyline(rows):
         delay = '<set attributeName="opacity" to="0" dur=".6s"/>' if isinstance(value, int) else ''
         parts.append(f'<text x="{x}" y="148" class="n">{escape(str(value))}{delay}</text>'
                      f'<text x="{x}" y="185">{label}</text>')
-    parts.append('<path d="M527 32V222" stroke="#354052"/><text x="562" y="40">14 DAYS</text>')
+    parts.append('<path d="M527 32V222" stroke="#354052"/><text x="562" y="40">DAILY MERGES · 14 DAYS</text>')
     for i in range(14):
         day = TODAY - timedelta(days=13-i)
         n = dates[day.isoformat()]
         h = min(108, round(12*n**.5)) if n else 3
-        front,side,roof = ('#ff7846','#a63719','#ffb488') if n else ('#35404d','#212c3c','#526070')
+        front,side,roof = ('#ff263e','#94132b','#ff9298') if n else ('#35404d','#212c3c','#526070')
         parts.append(f'<g transform="translate({564+i*35} 196)"><title>{day} · {n} merges</title>'
                      f'<g class="rise" style="animation:grow .55s {i*.035:.3f}s backwards">'
                      f'<path fill="{front}" d="M0 0h19v-{h}H0Z"/>'
                      f'<path fill="{side}" d="M19 0l9 -6v-{h}l-9 6Z"/>'
                      f'<path fill="{roof}" d="M0 -{h}l9 -6h19l-9 6Z"/>')
         for y in range(8,h-2,10):
-            parts.append(f'<path d="M4 -{y}h4m3 0h4" stroke="#ffde9d" stroke-width="3"/>')
+            parts.append(f'<path d="M4 -{y}h4m3 0h4" stroke="#ffebcd" stroke-width="3"/>')
         parts.append('</g>')
         if n:
             parts.append(f'<text x="13" y="-{h+13}" text-anchor="middle">{n}</text>')
@@ -94,19 +94,18 @@ def publish(rows):
         raise ValueError('Empty or duplicate results')
     svg = skyline(rows)
     ET.fromstring(svg)
-    recent = []
-    for title, url, _, _ in sorted(rows, key=lambda r:(r[2], r[1]), reverse=True)[:5]:
+    recent = ['| Pull request | Change | Merged (UTC) |', '| --- | --- | --- |']
+    for title, url, merged, _ in sorted(rows, key=lambda r:(r[2], r[1]), reverse=True)[:5]:
         if not re.fullmatch(r'https://github.com/[\w.-]+/[\w.-]+/pull/\d+', url):
             raise ValueError('Unexpected PR URL')
         owner, repo, _, number = url.split('/')[-4:]
         title = ' '.join(title.split())
         clean = ''.join(c if c.isalnum() or c == ' ' else f'&#{ord(c)};' for c in title)
-        recent.append(f'<a href="{url}"><img src="https://github.com/{owner}.png?size=40" '
-                      f'width="18" height="18" alt=""> <b>{repo} #{number}</b></a> &nbsp;{clean}<br>')
+        recent.append(f'| [{owner}/{repo}#{number}]({url}) | {clean} | {merged[:10]} |')
     md = Path('README.md')
     before, tail = md.read_text().split('<!-- merges -->')
     _, after = tail.split('<!-- /merges -->')
-    md.write_text(before + '<!-- merges -->\n' + '\n'.join(recent) + '\n<!-- /merges -->' + after)
+    md.write_text(before + '<!-- merges -->\n\n' + '\n'.join(recent) + '\n\n<!-- /merges -->' + after)
     Path('assets/contributions.svg').write_text(svg)
 
 

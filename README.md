@@ -15,27 +15,29 @@ I'm Huy, an IT student in Ho Chi Minh City. I build web apps with TypeScript and
 
 <img width="100%" src="assets/contributions.svg" alt="Public pull requests merged outside my own repositories, with a 14-day skyline of daily merges in UTC.">
 
-<sub>Public PRs merged outside my own repositories · Language by repository · [View all merges ↗](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Adelunsss2345+-user%3Adelunsss2345)</sub>
+<sub>[View all merged PRs ↗](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Adelunsss2345+-user%3Adelunsss2345) · Public repositories outside my account · Language based on each repository’s primary language</sub>
 
 ### Latest merges
 
 <!-- merges -->
-<a href="https://github.com/psorixins10/smooth/pull/1"><img src="https://github.com/psorixins10.png?size=40" width="18" height="18" alt=""> <b>smooth #1</b></a> &nbsp;Fix Linux download watch cancellation and rename pairing<br>
-<a href="https://github.com/lucid-softworks/lumen/pull/1533"><img src="https://github.com/lucid-softworks.png?size=40" width="18" height="18" alt=""> <b>lumen #1533</b></a> &nbsp;fix&#40;node&#41;&#58; preserve interleaved HTTP raw headers<br>
-<a href="https://github.com/lucid-softworks/lumen/pull/1530"><img src="https://github.com/lucid-softworks.png?size=40" width="18" height="18" alt=""> <b>lumen #1530</b></a> &nbsp;perf&#40;strings&#41;&#58; stop collecting split results at the requested limit<br>
-<a href="https://github.com/lucid-softworks/lumen/pull/1529"><img src="https://github.com/lucid-softworks.png?size=40" width="18" height="18" alt=""> <b>lumen #1529</b></a> &nbsp;perf&#40;regexp&#41;&#58; collect numbered capture spans for replacement callbacks<br>
-<a href="https://github.com/lucid-softworks/lumen/pull/1527"><img src="https://github.com/lucid-softworks.png?size=40" width="18" height="18" alt=""> <b>lumen #1527</b></a> &nbsp;perf&#40;json&#41;&#58; copy ASCII spans between quotes and backslashes<br>
+
+| Pull request | Change | Merged (UTC) |
+| --- | --- | --- |
+| [lucid-softworks/lumen#1533](https://github.com/lucid-softworks/lumen/pull/1533) | fix&#40;node&#41;&#58; preserve interleaved HTTP raw headers | 2026-12-29 |
+| [lucid-softworks/lumen#1530](https://github.com/lucid-softworks/lumen/pull/1530) | perf&#40;strings&#41;&#58; stop collecting split results at the requested limit | 2026-12-29 |
+| [lucid-softworks/lumen#1529](https://github.com/lucid-softworks/lumen/pull/1529) | perf&#40;regexp&#41;&#58; collect numbered capture spans for replacement callbacks | 2026-12-29 |
+| [lucid-softworks/lumen#1527](https://github.com/lucid-softworks/lumen/pull/1527) | perf&#40;json&#41;&#58; copy ASCII spans between quotes and backslashes | 2026-12-29 |
+| [lucid-softworks/lumen#1526](https://github.com/lucid-softworks/lumen/pull/1526) | perf&#40;engine&#41;&#58; parse short decimal strings without a float parser | 2026-12-29 |
+
 <!-- /merges -->
 
-<details>
-<summary>Two Rust parser fixes in thiserror</summary>
+### Rust highlights · [dtolnay/thiserror](https://github.com/dtolnay/thiserror)
 
-| Merged PR | What I changed |
+| PR | What I fixed |
 | --- | --- |
-| [thiserror #474](https://github.com/dtolnay/thiserror/pull/474) | Added support for Unicode field names in Rust error format strings. |
-| [thiserror #473](https://github.com/dtolnay/thiserror/pull/473) | Fixed how the parser reads field shorthand after the `..` range operator. |
-
-</details>
+| [#476](https://github.com/dtolnay/thiserror/pull/476) | Inferred formatting bounds for generic types inside arrays, tuples and references. |
+| [#474](https://github.com/dtolnay/thiserror/pull/474) | Made format strings recognize Unicode field names. |
+| [#473](https://github.com/dtolnay/thiserror/pull/473) | Fixed how the parser reads field shorthand after the `..` range operator. |
 
 ## Architecture
 
