@@ -31,7 +31,17 @@ I'm Huy, an IT student in Ho Chi Minh City. I build web apps with TypeScript and
 
 <!-- /merges -->
 
-### Rust highlights · [dtolnay/thiserror](https://github.com/dtolnay/thiserror)
+### Selected proposals · [fursonek/smooth](https://github.com/fursonek/smooth)
+
+| PR | Proposed change |
+| --- | --- |
+| [#2036](https://github.com/fursonek/smooth/pull/2036) | Release the Windows clipboard before decoding text and images so other apps can access it sooner. |
+| [#2042](https://github.com/fursonek/smooth/pull/2042) | Distinguish 24 hours from one calendar day when a daylight saving change shifts the clock. |
+| [#2018](https://github.com/fursonek/smooth/pull/2018) | Let users adjust the gap between app icons without resizing the icons or the bar. |
+
+[All my Smooth pull requests ↗](https://github.com/fursonek/smooth/pulls?q=is%3Apr+author%3Adelunsss2345)
+
+### Merged fixes · [dtolnay/thiserror](https://github.com/dtolnay/thiserror)
 
 | PR | What I fixed |
 | --- | --- |
