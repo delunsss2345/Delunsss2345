@@ -23,11 +23,11 @@ I'm Huy, an IT student in Ho Chi Minh City. I build web apps with TypeScript and
 
 | Pull request | Change | Merged (UTC) |
 | --- | --- | --- |
+| [dtolnay/thiserror#478](https://github.com/dtolnay/thiserror/pull/478) | Avoid generated format argument name collisions | 2026-12-31 |
 | [blnkfinance/blnk#544](https://github.com/blnkfinance/blnk/pull/544) | fix&#40;auth&#41;&#58; enforce read scopes for included resources | 2026-12-30 |
 | [lucid-softworks/lumen#1602](https://github.com/lucid-softworks/lumen/pull/1602) | perf&#40;engine&#41;&#58; avoid temporary DataView byte allocations | 2026-12-30 |
 | [lucid-softworks/lumen#1533](https://github.com/lucid-softworks/lumen/pull/1533) | fix&#40;node&#41;&#58; preserve interleaved HTTP raw headers | 2026-12-29 |
 | [lucid-softworks/lumen#1530](https://github.com/lucid-softworks/lumen/pull/1530) | perf&#40;strings&#41;&#58; stop collecting split results at the requested limit | 2026-12-29 |
-| [lucid-softworks/lumen#1529](https://github.com/lucid-softworks/lumen/pull/1529) | perf&#40;regexp&#41;&#58; collect numbered capture spans for replacement callbacks | 2026-12-29 |
 
 <!-- /merges -->
 
