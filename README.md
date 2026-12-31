@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/delunsss2345/Delunsss2345/43f1dd252ae7711946dbafdaf7ef370772adcace/assets/light.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/delunsss2345/Delunsss2345/43f1dd252ae7711946dbafdaf7ef370772adcace/assets/dark.svg" alt="Phạm Thanh Huy — Full-stack developer in Ho Chi Minh City with a backend focus">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/delunsss2345/Delunsss2345/245f38facddfef3daf937b7eefce4fbfb088b806/assets/guts-light.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/delunsss2345/Delunsss2345/245f38facddfef3daf937b7eefce4fbfb088b806/assets/guts-dark.svg" alt="Phạm Thanh Huy — Full-stack developer in Ho Chi Minh City with a backend focus">
 </picture>
 
 <p align="center">
